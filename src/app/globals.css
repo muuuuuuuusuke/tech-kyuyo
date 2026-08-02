@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+/*
+  読者はエンジニア。ダークで、数字はモノスペース、装飾は罫線のみ。
+  エディタの配色に近い落ち着いた暗さにして、
+  「あなたの位置」のアンバーだけを唯一の暖色にする。
+
+  ライトモードは持たない。分布グラフの帯と位置線の対比が
+  明暗の反転で崩れるため、片方に固定する。
+*/
+:root {
+  --paper: #14181c;
+  --paper-raised: #1b2026;
+  --ink: #e8ebee;
+  --ink-soft: #9aa4ad;
+  --ink-faint: #626c75;
+  --line: #2a3138;
+  --accent: #4cc38a;
+  --accent-soft: #1d2b25;
+  /* 自分の位置を示す唯一の暖色。他のどこにも使わない。 */
+  --you: #e5a54b;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-paper-raised: var(--paper-raised);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-ink-faint: var(--ink-faint);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-you: var(--you);
+  --font-sans: "IBM Plex Sans JP", "Hiragino Sans", "Yu Gothic", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-feature-settings: "palt";
+}
+
+.display {
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+
+/* 金額・順位はすべてモノスペース。桁が縦に揃う。 */
+.figure {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.label {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--ink-faint);
+}
