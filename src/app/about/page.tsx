@@ -127,6 +127,24 @@ export default function AboutPage() {
         </li>
         <li className="ml-5 list-disc">
           <a
+            href="https://kyuyo-rank.vercel.app"
+            className="text-accent underline underline-offset-2"
+          >
+            医療・介護の給与相場ランキング
+          </a>
+          ：看護師・保育士・介護職などの給与相場を公的統計から見られるツール
+        </li>
+        <li className="ml-5 list-disc">
+          <a
+            href="https://jikka-chika.vercel.app"
+            className="text-accent underline underline-offset-2"
+          >
+            実家の地価
+          </a>
+          ：全国の住宅地の地価と30年の推移を市区町村別に見られるツール
+        </li>
+        <li className="ml-5 list-disc">
+          <a
             href="https://animal-videos-six.vercel.app"
             className="text-accent underline underline-offset-2"
           >
