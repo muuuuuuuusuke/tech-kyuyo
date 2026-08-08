@@ -73,6 +73,21 @@ export default function Home() {
 
   return (
     <main className="mx-auto w-full max-w-3xl px-5 py-10 sm:py-14">
+      {/*
+        キービジュアル。技術職。医療・介護側(kyuyo-rank)と揃えて、こちらも手だけにする。
+        顔の写った写真は推薦と読まれうるので使わない。
+        写真は Pexels（商用可・クレジット不要／出典は PEXELS_CREDITS.md）。
+      */}
+      <div className="-mx-5 -mt-10 mb-10 sm:-mt-14">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src="/kv.jpg"
+          alt=""
+          width={1600}
+          height={600}
+          className="h-[180px] w-full object-cover sm:h-[240px]"
+        />
+      </div>
       <p className="label">厚生労働省 {META.survey}</p>
       <h1 className="display mt-3 text-[clamp(1.9rem,6vw,3rem)]">
         その給料は、同じ職種の

@@ -50,7 +50,7 @@ export default function RootLayout({
         <header className="border-b border-line bg-paper-raised">
           <div className="mx-auto flex w-full max-w-3xl items-center justify-between px-5 py-3.5">
             <Link href="/" className="display text-sm hover:text-accent">
-              給与相場ランキング
+              {SITE_NAME}
             </Link>
             <Link
               href="/shokushu"
